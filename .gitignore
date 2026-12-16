@@ -1,0 +1,25 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Database
+notes_db/
+
+# Logs
+logs/
+*.log
+
+# Editor
+.vscode/
+.idea/
